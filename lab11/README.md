@@ -8,4 +8,4 @@ npm run dev      # http://127.0.0.1:5511
 npm test         # the eight public checks
 ```
 
-You change `src/SignUpForm.jsx`, `src/Checkout.jsx`, `src/Inbox.jsx`, `src/PickupTime.jsx` and `src/TicketOffer.jsx`. Keep the other supplied files as they are.
+
